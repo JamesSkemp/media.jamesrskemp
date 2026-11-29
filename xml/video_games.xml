@@ -67421,6 +67421,48 @@
 		<own>yes</own>
 		<notes>Normally $24.99, but free with Plus.</notes>
 	</game>
+	<game id="4756" electronic="true" addOn="true">
+		<title>Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition Upgrade Pack</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch 2</version>
+		</system>
+		<purchase>
+			<date>2026-11-27</date>
+			<price>6.99</price>
+			<place>Nintendo eShop</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $9.99 but on sale.</notes>
+	</game>
+	<game id="4757" electronic="true">
+		<title>13 Sentinels: Aegis Rim</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch</version>
+		</system>
+		<purchase>
+			<date>2026-11-28</date>
+			<price>14.99</price>
+			<place>Nintendo eShop</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $59.99, but on sale.</notes>
+	</game>
+	<game id="4758" electronic="true" addOn="true">
+		<title>Teenage Mutant Ninja Turtles: Splintered Fate - Slash Character DLC</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch</version>
+		</system>
+		<purchase>
+			<date>2026-11-29</date>
+			<price>3.99</price>
+			<place>Nintendo eShop</place>
+		</purchase>
+		<own>yes</own>
+		<notes/>
+	</game>
 	<!-- after adding new items run the following from root:
 	npm run build:video_games
 	-->

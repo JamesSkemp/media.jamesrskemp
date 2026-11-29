@@ -85793,6 +85793,62 @@
 					"id": 4755,
 					"electronic": true
 				}
+			},
+			{
+				"title": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition Upgrade Pack",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch 2"
+				},
+				"purchase": {
+					"date": "2026-11-27",
+					"price": "6.99",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "Normally $9.99 but on sale.",
+				"meta": {
+					"id": 4756,
+					"electronic": true,
+					"addOn": true
+				}
+			},
+			{
+				"title": "13 Sentinels: Aegis Rim",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch"
+				},
+				"purchase": {
+					"date": "2026-11-28",
+					"price": "14.99",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "Normally $59.99, but on sale.",
+				"meta": {
+					"id": 4757,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Teenage Mutant Ninja Turtles: Splintered Fate - Slash Character DLC",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch"
+				},
+				"purchase": {
+					"date": "2026-11-29",
+					"price": "3.99",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "",
+				"meta": {
+					"id": 4758,
+					"electronic": true,
+					"addOn": true
+				}
 			}
 		]
 	}

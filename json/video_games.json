@@ -85849,6 +85849,25 @@
 					"electronic": true,
 					"addOn": true
 				}
+			},
+			{
+				"title": "Kirby and the Forgotten Land - Nintendo Switch 2 Edition + Star-Crossed World Upgrade Pack",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch 2"
+				},
+				"purchase": {
+					"date": "2026-11-30",
+					"price": "13.99",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "Normally $19.99, but on sale.",
+				"meta": {
+					"id": 4759,
+					"electronic": true,
+					"addOn": true
+				}
 			}
 		]
 	}

@@ -67463,10 +67463,27 @@
 		<own>yes</own>
 		<notes/>
 	</game>
+	<game id="4759" electronic="true" addOn="true">
+		<title>Kirby and the Forgotten Land - Nintendo Switch 2 Edition + Star-Crossed World Upgrade Pack</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch 2</version>
+		</system>
+		<purchase>
+			<date>2026-11-30</date>
+			<price>13.99</price>
+			<place>Nintendo eShop</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $19.99, but on sale.</notes>
+	</game>
 	<!-- after adding new items run the following from root:
 	npm run build:video_games
 	-->
 	<!--
+		pending: Switch 2 and physical games
+			Nintendo.com controllers
+			Target/Amazon controllers
 	-->
 	<!--
 		pending: two controller adapters, one controller, one arcade controller, one sega usb controller, April's Zelda controller, Lite2 controller, black Switch controller, 2 Wii controllers, DS, DS games

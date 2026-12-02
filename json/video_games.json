@@ -85868,6 +85868,24 @@
 					"electronic": true,
 					"addOn": true
 				}
+			},
+			{
+				"title": "Nintendo Hyrule Warriors: Age of Calamity and Hyrule Warriors: Age of Calamity Expansion Pass Bundle",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch"
+				},
+				"purchase": {
+					"date": "2026-12-02",
+					"price": "33.53",
+					"place": "Walmart.com"
+				},
+				"own": true,
+				"notes": "Black Friday-ish sale?",
+				"meta": {
+					"id": 4760,
+					"electronic": true
+				}
 			}
 		]
 	}

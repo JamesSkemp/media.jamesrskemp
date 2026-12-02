@@ -67477,6 +67477,20 @@
 		<own>yes</own>
 		<notes>Normally $19.99, but on sale.</notes>
 	</game>
+	<game id="4760" electronic="true">
+		<title>Nintendo Hyrule Warriors: Age of Calamity and Hyrule Warriors: Age of Calamity Expansion Pass Bundle</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch</version>
+		</system>
+		<purchase>
+			<date>2026-12-02</date>
+			<price>33.53</price>
+			<place>Walmart.com</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Black Friday-ish sale?</notes>
+	</game>
 	<!-- after adding new items run the following from root:
 	npm run build:video_games
 	-->

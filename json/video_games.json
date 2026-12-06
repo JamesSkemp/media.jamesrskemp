@@ -85886,6 +85886,60 @@
 					"id": 4760,
 					"electronic": true
 				}
+			},
+			{
+				"title": "My Own Hero Party",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-06",
+					"price": "4.89",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $6.99, but launch sale. Came out on the 4th, had wishlisted 10/11.",
+				"meta": {
+					"id": 4761,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Wielders of the Essence",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-06",
+					"price": "5.39",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $5.99, but bundled with another game I own.",
+				"meta": {
+					"id": 4762,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Wanderburg",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-06",
+					"price": "8.77",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $14.99, but on sale.",
+				"meta": {
+					"id": 4763,
+					"electronic": true
+				}
 			}
 		]
 	}

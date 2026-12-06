@@ -67491,6 +67491,48 @@
 		<own>yes</own>
 		<notes>Black Friday-ish sale?</notes>
 	</game>
+	<game id="4761" electronic="true">
+		<title>My Own Hero Party</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2026-12-06</date>
+			<price>4.89</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $6.99, but launch sale. Came out on the 4th, had wishlisted 10/11.</notes>
+	</game>
+	<game id="4762" electronic="true">
+		<title>Wielders of the Essence</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2026-12-06</date>
+			<price>5.39</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $5.99, but bundled with another game I own.</notes>
+	</game>
+	<game id="4763" electronic="true">
+		<title>Wanderburg</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2026-12-06</date>
+			<price>8.77</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $14.99, but on sale.</notes>
+	</game>
 	<!-- after adding new items run the following from root:
 	npm run build:video_games
 	-->

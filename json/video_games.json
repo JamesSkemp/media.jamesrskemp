@@ -85940,6 +85940,42 @@
 					"id": 4763,
 					"electronic": true
 				}
+			},
+			{
+				"title": "Hogwarts Legacy",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch"
+				},
+				"purchase": {
+					"date": "2026-12-10",
+					"price": "5.99",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "Normally $59.99, but on sale.",
+				"meta": {
+					"id": 4764,
+					"electronic": true
+				}
+			},
+			{
+				"title": "BioShock: Legacy Collection",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch"
+				},
+				"purchase": {
+					"date": "2026-12-10",
+					"price": "7.49",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "Normally $49.99, but on sale. Just released today. Includes all three games.",
+				"meta": {
+					"id": 4765,
+					"electronic": true
+				}
 			}
 		]
 	}

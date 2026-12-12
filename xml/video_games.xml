@@ -67561,6 +67561,20 @@
 		<own>yes</own>
 		<notes>Normally $49.99, but on sale. Just released today. Includes all three games.</notes>
 	</game>
+	<game id="4766">
+		<title>Xenoblade Chronicles X: Definitive Edition</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch</version>
+		</system>
+		<purchase>
+			<date>2026-12-06</date>
+			<price>50.00</price>
+			<place>Amazon.com (Westronique)</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Received 12/10/2026. On sale.</notes>
+	</game>
 	<!-- after adding new items run the following from root:
 	npm run build:video_games
 	-->

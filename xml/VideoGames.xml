@@ -2393,6 +2393,20 @@
 			<own>yes</own>
 			<notes>Received same day. On sale. My controller.</notes>
 		</item>
+		<item id="174">
+			<name>8BitDo Ultimate 2C Bluetooth Controller for Switch/Switch 2, Blue</name>
+			<system>
+				<console>Nintendo</console>
+				<version>Switch</version>
+			</system>
+			<purchase>
+				<date>2026-11-10</date>
+				<price>29.99</price>
+				<place>Amazon.com</place>
+			</purchase>
+			<own>yes</own>
+			<notes>Received 11/12/2026.</notes>
+		</item>
 		<!--
 		<item id="">
 			<name></name>

@@ -85976,6 +85976,131 @@
 					"id": 4765,
 					"electronic": true
 				}
+			},
+			{
+				"title": "Xenoblade Chronicles X: Definitive Edition",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch"
+				},
+				"purchase": {
+					"date": "2026-12-06",
+					"price": "50.00",
+					"place": "Amazon.com (Westronique)"
+				},
+				"own": true,
+				"notes": "Received 12/10/2026. On sale.",
+				"meta": {
+					"id": 4766
+				}
+			},
+			{
+				"title": "DeCube",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-12",
+					"price": "5.39",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $5.99, but on sale. Just came out on the 10th.",
+				"meta": {
+					"id": 4767,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Lord of the Rings, The: War in the North - Legacy Edition",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-12",
+					"price": "9.99",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $19.99, but on sale. Also buying for April so we can play together.",
+				"meta": {
+					"id": 4768,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Legion Breaker",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-14",
+					"price": "6.29",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $6.99, but bundled with a game I have.",
+				"meta": {
+					"id": 4769,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Tony Hawk's Pro Skater 3 + 4 - Cross-Gen Edition",
+				"system": {
+					"console": "PlayStation",
+					"version": "5"
+				},
+				"purchase": {
+					"date": "2026-12-14",
+					"price": "0.00",
+					"place": "PlayStation Network"
+				},
+				"own": true,
+				"notes": "Normally $49.99, but free with Plus.",
+				"meta": {
+					"id": 4770,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Dragon Ball Xenoverse 2",
+				"system": {
+					"console": "PlayStation",
+					"version": "5"
+				},
+				"purchase": {
+					"date": "2026-12-14",
+					"price": "0.00",
+					"place": "PlayStation Network"
+				},
+				"own": true,
+				"notes": "Normally $19.99, but free with Plus.",
+				"meta": {
+					"id": 4771,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Amnesia: The Bunker",
+				"system": {
+					"console": "PlayStation",
+					"version": "4"
+				},
+				"purchase": {
+					"date": "2026-12-14",
+					"price": "0.00",
+					"place": "PlayStation Network"
+				},
+				"own": true,
+				"notes": "Normally $24.99, but free with Plus.",
+				"meta": {
+					"id": 4772,
+					"electronic": true
+				}
 			}
 		]
 	}

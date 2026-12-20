@@ -86101,6 +86101,240 @@
 					"id": 4772,
 					"electronic": true
 				}
+			},
+			{
+				"title": "Vampire Party",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "0.00",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $1.99, but free for launch day(s).",
+				"meta": {
+					"id": 4773,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Palworld",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "18.89",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $29.99, but Winter sale.",
+				"meta": {
+					"id": 4774,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Nicktoons & The Dice of Destiny",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4775,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Nickelodeon All-Star Brawl 2",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4776,
+					"electronic": true
+				}
+			},
+			{
+				"title": "NBA BOUNCE",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4777,
+					"electronic": true
+				}
+			},
+			{
+				"title": "PAW Patrol Mighty Pups Save Adventure Bay",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4778,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Rudolph the Red-Nosed Reindeer",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4779,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Looney Tunes: Wacky World of Sports",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4780,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Chicken Run: Eggstraction",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4781,
+					"electronic": true
+				}
+			},
+			{
+				"title": "SpongeBob SquarePants: The Patrick Star Game",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4782,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Snoopy & The Great Mystery Club",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4783,
+					"electronic": true
+				}
+			},
+			{
+				"title": "DreamWorks Gabby's Dollhouse: Ready to Party",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4784,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Bluey: The Videogame",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-19",
+					"price": "1.00",
+					"place": "Humble Bundle"
+				},
+				"own": true,
+				"notes": "Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.",
+				"meta": {
+					"id": 4785,
+					"electronic": true
+				}
 			}
 		]
 	}

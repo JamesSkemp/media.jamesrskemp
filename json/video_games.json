@@ -86335,6 +86335,61 @@
 					"id": 4785,
 					"electronic": true
 				}
+			},
+			{
+				"title": "Terminator 2D: NO FATE",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-24",
+					"price": "19.49",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $29.99, but Winter sale.",
+				"meta": {
+					"id": 4786,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Bounty of One - Panic in the Mines",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-24",
+					"price": "2.69",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $2.99, but Winter sale.",
+				"meta": {
+					"id": 4787,
+					"electronic": true,
+					"addOn": true
+				}
+			},
+			{
+				"title": "Booster Pack Heroes",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2026-12-24",
+					"price": "6.99",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $9.99 but Winter sale.",
+				"meta": {
+					"id": 4788,
+					"electronic": true
+				}
 			}
 		]
 	}

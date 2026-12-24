@@ -67841,6 +67841,34 @@
 		<own>yes</own>
 		<notes>Part of Outright Games x GameMill BIG Family Fun Bundle, which was $18 for 11 games, 9 of which were very kid stuff. Had purchased for Elliott a few days before, but there were two games for us to play together.</notes>
 	</game>
+	<game id="4786" electronic="true">
+		<title>Terminator 2D: NO FATE</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2026-12-24</date>
+			<price>19.49</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $29.99, but Winter sale.</notes>
+	</game>
+	<game id="4787" electronic="true" addOn="true">
+		<title>Bounty of One - Panic in the Mines</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2026-12-24</date>
+			<price>2.69</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $2.99, but Winter sale.</notes>
+	</game>
 	<!-- after adding new items run the following from root:
 	npm run build:video_games
 	-->

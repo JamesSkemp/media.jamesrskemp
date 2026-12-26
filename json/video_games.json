@@ -86390,6 +86390,95 @@
 					"id": 4788,
 					"electronic": true
 				}
+			},
+			{
+				"title": "Super Mario Bros. Wonder - Nintendo Switch 2 Edition + Meetup in Bellabel Park Upgrade Pack",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch 2"
+				},
+				"purchase": {
+					"date": "2026-12-26",
+					"price": "19.99",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "",
+				"meta": {
+					"id": 4789,
+					"electronic": true
+				}
+			},
+			{
+				"title": "STAR OCEAN First Departure R",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch"
+				},
+				"purchase": {
+					"date": "2026-12-26",
+					"price": "6.29",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "Normally $20.99, but on sale. Not available on Steam or I'd buy it there.",
+				"meta": {
+					"id": 4790,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Minecraft: ULTIMATE COLLECTION",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch 2"
+				},
+				"purchase": {
+					"date": "2026-12-26",
+					"price": "19.99",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "Discounted as we own Minecraft physical. Normally $49.99.",
+				"meta": {
+					"id": 4791,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Donkey Kong Bananza",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch 2"
+				},
+				"purchase": {
+					"date": "2026-11-23",
+					"price": "49.99",
+					"place": "Madison Hilldale Target"
+				},
+				"own": true,
+				"notes": "For Elliott for Christmas.",
+				"meta": {
+					"id": 4792
+				}
+			},
+			{
+				"title": "Mario Kart World",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch 2"
+				},
+				"purchase": {
+					"date": "2026-11-23",
+					"price": "0.00",
+					"place": "Madison Hilldale Target"
+				},
+				"own": true,
+				"notes": "For Elliott for Christmas. Came with Switch 2.",
+				"meta": {
+					"id": 4793,
+					"electronic": true
+				}
 			}
 		]
 	}

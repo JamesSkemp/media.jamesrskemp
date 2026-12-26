@@ -2407,6 +2407,34 @@
 			<own>yes</own>
 			<notes>Received 11/12/2026.</notes>
 		</item>
+		<item id="175">
+			<name>Nintendo Switch 2 + Mario Kart Bundle</name>
+			<system>
+				<console>Nintendo</console>
+				<version>Switch 2</version>
+			</system>
+			<purchase>
+				<date>2026-11-23</date>
+				<price>499.99</price>
+				<place>Madison Hilldale Target</place>
+			</purchase>
+			<own>yes</own>
+			<notes>Elliott technically paid $200 towards. Also got 250GB SD card for $59.99 12/4/2026 from same location.</notes>
+		</item>
+		<item id="176">
+			<name>Turtle Beach Afterglow Wave Wireless Controller (Black)</name>
+			<system>
+				<console>Nintendo</console>
+				<version>Switch 2</version>
+			</system>
+			<purchase>
+				<date>2026-11-28</date>
+				<price>39.99</price>
+				<place>Target.com</place>
+			</purchase>
+			<own>yes</own>
+			<notes>For Elliott, for Xmas.</notes>
+		</item>
 		<!--
 		<item id="">
 			<name></name>

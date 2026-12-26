@@ -67883,6 +67883,76 @@
 		<own>yes</own>
 		<notes>Normally $9.99 but Winter sale.</notes>
 	</game>
+	<game id="4789" electronic="true">
+		<title>Super Mario Bros. Wonder - Nintendo Switch 2 Edition + Meetup in Bellabel Park Upgrade Pack</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch 2</version>
+		</system>
+		<purchase>
+			<date>2026-12-26</date>
+			<price>19.99</price>
+			<place>Nintendo eShop</place>
+		</purchase>
+		<own>yes</own>
+		<notes/>
+	</game>
+	<game id="4790" electronic="true">
+		<title>STAR OCEAN First Departure R</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch</version>
+		</system>
+		<purchase>
+			<date>2026-12-26</date>
+			<price>6.29</price>
+			<place>Nintendo eShop</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $20.99, but on sale. Not available on Steam or I'd buy it there.</notes>
+	</game>
+	<game id="4791" electronic="true">
+		<title>Minecraft: ULTIMATE COLLECTION</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch 2</version>
+		</system>
+		<purchase>
+			<date>2026-12-26</date>
+			<price>19.99</price>
+			<place>Nintendo eShop</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Discounted as we own Minecraft physical. Normally $49.99.</notes>
+	</game>
+	<game id="4792">
+		<title>Donkey Kong Bananza</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch 2</version>
+		</system>
+		<purchase>
+			<date>2026-11-23</date>
+			<price>49.99</price>
+			<place>Madison Hilldale Target</place>
+		</purchase>
+		<own>yes</own>
+		<notes>For Elliott for Christmas.</notes>
+	</game>
+	<game id="4793" electronic="true">
+		<title>Mario Kart World</title>
+		<system>
+			<console>Nintendo</console>
+			<version>Switch 2</version>
+		</system>
+		<purchase>
+			<date>2026-11-23</date>
+			<price>0.00</price>
+			<place>Madison Hilldale Target</place>
+		</purchase>
+		<own>yes</own>
+		<notes>For Elliott for Christmas. Came with Switch 2.</notes>
+	</game>
 	<!-- after adding new items run the following from root:
 	npm run build:video_games
 	-->

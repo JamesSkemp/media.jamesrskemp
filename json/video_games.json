@@ -86479,6 +86479,42 @@
 					"id": 4793,
 					"electronic": true
 				}
+			},
+			{
+				"title": "FINAL FANTASY VII REMAKE INTERGRADE",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch 2"
+				},
+				"purchase": {
+					"date": "2026-12-30",
+					"price": "7.99",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "Normally $39.99, but on sale.",
+				"meta": {
+					"id": 4794,
+					"electronic": true
+				}
+			},
+			{
+				"title": "FINAL FANTASY VII REBIRTH",
+				"system": {
+					"console": "Nintendo",
+					"version": "Switch 2"
+				},
+				"purchase": {
+					"date": "2026-12-30",
+					"price": "7.49",
+					"place": "Nintendo eShop"
+				},
+				"own": true,
+				"notes": "Normally $49.99, but on sale.",
+				"meta": {
+					"id": 4795,
+					"electronic": true
+				}
 			}
 		]
 	}

@@ -86515,6 +86515,96 @@
 					"id": 4795,
 					"electronic": true
 				}
+			},
+			{
+				"title": "Clair Obscur: Expedition 33 Deluxe Edition",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2027-01-01",
+					"price": "41.99",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $59.99, but Winter sale.",
+				"meta": {
+					"id": 4796,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Hogwarts Legacy",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2027-01-01",
+					"price": "5.99",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $59.99, but Winter sale. April says it's good.",
+				"meta": {
+					"id": 4797,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Stray",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2027-01-01",
+					"price": "14.99",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $29.99, but Winter sale.",
+				"meta": {
+					"id": 4798,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Loopler, The",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2027-01-01",
+					"price": "7.99",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $9.99, but Winter sale.",
+				"meta": {
+					"id": 4799,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Marvel's Spider-Man Remastered",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2027-01-01",
+					"price": "23.99",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $59.99, but Winter sale.",
+				"meta": {
+					"id": 4800,
+					"electronic": true
+				}
 			}
 		]
 	}

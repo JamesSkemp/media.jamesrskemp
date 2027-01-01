@@ -67981,6 +67981,76 @@
 		<own>yes</own>
 		<notes>Normally $49.99, but on sale.</notes>
 	</game>
+	<game id="4796" electronic="true">
+		<title>Clair Obscur: Expedition 33 Deluxe Edition</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2027-01-01</date>
+			<price>41.99</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $59.99, but Winter sale.</notes>
+	</game>
+	<game id="4797" electronic="true">
+		<title>Hogwarts Legacy</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2027-01-01</date>
+			<price>5.99</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $59.99, but Winter sale. April says it's good.</notes>
+	</game>
+	<game id="4798" electronic="true">
+		<title>Stray</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2027-01-01</date>
+			<price>14.99</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $29.99, but Winter sale.</notes>
+	</game>
+	<game id="4799" electronic="true">
+		<title>Loopler, The</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2027-01-01</date>
+			<price>7.99</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $9.99, but Winter sale.</notes>
+	</game>
+	<game id="4800" electronic="true">
+		<title>Marvel's Spider-Man Remastered</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2027-01-01</date>
+			<price>23.99</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $59.99, but Winter sale.</notes>
+	</game>
 	<!-- after adding new items run the following from root:
 	npm run build:video_games
 	-->

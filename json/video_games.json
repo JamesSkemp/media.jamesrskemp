@@ -86605,6 +86605,24 @@
 					"id": 4800,
 					"electronic": true
 				}
+			},
+			{
+				"title": "Warhammer Survivors",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2027-01-01",
+					"price": "5.75",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $7.99, but Winter sale.",
+				"meta": {
+					"id": 4801,
+					"electronic": true
+				}
 			}
 		]
 	}

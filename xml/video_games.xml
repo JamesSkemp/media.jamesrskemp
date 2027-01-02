@@ -68065,6 +68065,34 @@
 		<own>yes</own>
 		<notes>Normally $7.99, but Winter sale.</notes>
 	</game>
+	<game id="4802" electronic="true">
+		<title>Phantom Breaker: Battle Grounds Ultimate</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2027-01-01</date>
+			<price>6.24</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $24.99, but Winter sale. Also getting for Elliott.</notes>
+	</game>
+	<game id="4803" electronic="true" addOn="true">
+		<title>Phantom Breaker: Battle Grounds Ultimate - KAHO DLC</title>
+		<system>
+			<console>PC</console>
+			<version/>
+		</system>
+		<purchase>
+			<date>2027-01-01</date>
+			<price>1.24</price>
+			<place>Steam</place>
+		</purchase>
+		<own>yes</own>
+		<notes>Normally $4.99, but Winter sale.</notes>
+	</game>
 	<!-- after adding new items run the following from root:
 	npm run build:video_games
 	-->

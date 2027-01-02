@@ -86623,6 +86623,43 @@
 					"id": 4801,
 					"electronic": true
 				}
+			},
+			{
+				"title": "Phantom Breaker: Battle Grounds Ultimate",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2027-01-01",
+					"price": "6.24",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $24.99, but Winter sale. Also getting for Elliott.",
+				"meta": {
+					"id": 4802,
+					"electronic": true
+				}
+			},
+			{
+				"title": "Phantom Breaker: Battle Grounds Ultimate - KAHO DLC",
+				"system": {
+					"console": "PC",
+					"version": ""
+				},
+				"purchase": {
+					"date": "2027-01-01",
+					"price": "1.24",
+					"place": "Steam"
+				},
+				"own": true,
+				"notes": "Normally $4.99, but Winter sale.",
+				"meta": {
+					"id": 4803,
+					"electronic": true,
+					"addOn": true
+				}
 			}
 		]
 	}
